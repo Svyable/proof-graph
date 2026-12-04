@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "claims": [
+    {
+      "id": "jsp:000412:i",
+      "problem": "erdos:514",
+      "statement": "Every entire non-polynomial function admits a continuous path to infinity along which its norm divided by every natural power of the radius tends to infinity.",
+      "status": "pending_replay",
+      "sources": [
+        "https://github.com/hongjin-he/erdos-lean/blob/b932841ff3d80f369a5a9308b6b3e88a78dd37ee/ErdosLean/Erdos514/Main.lean"
+      ],
+      "formalizer": "HongJin He"
+    },
+    {
+      "id": "erdos:514:i",
+      "problem": "erdos:514",
+      "statement": "Every transcendental entire function admits such a path.",
+      "status": "pending_replay",
+      "sources": [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8514",
+        "https://www.erdosproblems.com/514"
+      ]
+    },
+    {
+      "id": "erdos:514:ii",
+      "problem": "erdos:514",
+      "statement": "Estimate path length in terms of maximum modulus; precise formal target not yet selected.",
+      "status": "unresolved",
+      "sources": [
+        "https://www.erdosproblems.com/514",
+        "https://doi.org/10.1112/jlms/s2-32.3.497"
+      ]
+    },
+    {
+      "id": "erdos:514:iii-power",
+      "problem": "erdos:514",
+      "statement": "The universal existence of a path growing faster than a positive power of maximum modulus is false.",
+      "status": "conditional_unverified",
+      "sources": [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8514",
+        "https://arxiv.org/abs/1809.07200"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "pg:514:adapter",
+      "source": "jsp:000412:i",
+      "target": "erdos:514:i",
+      "kind": "implies",
+      "status": "pending_replay",
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/pull/8514",
+      "declaration": "Erdos514.erdos_514.parts.i_of_not_polynomial"
+    }
+  ],
+  "gaps": [
+    {
+      "claim": "erdos:514:i",
+      "description": "Independently replay source and compose exact target; audit axioms and Palomar status."
+    },
+    {
+      "claim": "erdos:514:ii",
+      "description": "Specify quantitative path-length claim from literature."
+    },
+    {
+      "claim": "erdos:514:iii-power",
+      "description": "Formalize Hayman existence theorem and replay conditional deduction."
+    }
+  ]
+}
