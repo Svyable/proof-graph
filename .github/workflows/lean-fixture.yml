@@ -26,3 +26,5 @@ jobs:
           lean Extract.lean | tee /tmp/pg-extract.log
           grep -F 'PG_DECL And.left' /tmp/pg-extract.log
           grep -F 'PG_DECL And.right' /tmp/pg-extract.log
+      - name: Reconcile finite Boolean benchmark
+        run: python scripts/check_finite.py

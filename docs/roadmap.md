@@ -9,8 +9,8 @@
 | PG-005 | Candidate adapter port, incompatible pins detected | Actual external replay and exact upstream composition |
 | PG-006 | Curated JSP/Erdős/Formal Conjectures/literature crosswalk | Live adapters, Palomar and Mathlib declaration coverage |
 | PG-007 | Lexical fingerprint and rebuildable SQLite | Elaborated structural fingerprints and larger index |
-| PG-008 | Explicit candidate adapter and typed relation records | General certified adapter synthesis |
-| PG-009 | Synthetic 100-query retrieval baseline | Labeled mathematical pairs and compute comparison |
+| PG-008 | Explicit candidate adapter and typed relation records | General certified adapter synthesis beyond finite Boolean formulas |
+| PG-009 | Synthetic 100-query retrieval plus finite Boolean reconciliation corpus | Labeled mathematical pairs and compute comparison |
 | PG-010 | Attribution-aware draft dossier generator | Reproducible upstream patch with verified proof |
 | PG-011 | Proposed dependency fan-out ranking | Verified graph edges, cost and uncertainty calibration |
 | PG-012 | Loopback HTTP and experimental stdio MCP subset | Protocol conformance, public deployment and scalability |
