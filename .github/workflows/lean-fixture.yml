@@ -28,3 +28,6 @@ jobs:
           grep -F 'PG_DECL And.right' /tmp/pg-extract.log
       - name: Reconcile finite Boolean benchmark
         run: python scripts/check_finite.py
+      - name: Check structural declaration encoding
+        working-directory: lean
+        run: lean Structural.lean
