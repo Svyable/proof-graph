@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pg:514:jsp-status",
+    "claim": "jsp:000412:i",
+    "source": {
+      "repository": "TheJustinSunPrize/awards",
+      "revision": "f6ef7124a8569d2549c2614c6cf64e8da9b32d5e",
+      "path": "problems/catalog-0401-0500.md",
+      "reported_status": "Open",
+      "reported_lean_proof": "No"
+    },
+    "counterevidence": {
+      "repository": "hongjin-he/erdos-lean",
+      "revision": "b932841ff3d80f369a5a9308b6b3e88a78dd37ee",
+      "declaration": "Erdos514.erdos_514"
+    },
+    "status": "candidate",
+    "action": "Verify external proof and statement match before proposing catalogue correction."
+  }
+]
