@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "case": "erdos:514",
+  "sources": [
+    {
+      "id": "external",
+      "repository": "https://github.com/hongjin-he/erdos-lean",
+      "revision": "b932841ff3d80f369a5a9308b6b3e88a78dd37ee",
+      "toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "module": "ErdosLean.Erdos514.Main",
+      "declaration": "Erdos514.erdos_514",
+      "statement": "Erdos514.Erdos514Statement",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "target",
+      "repository": "https://github.com/Svyable/formal-conjectures",
+      "revision": "c39e8f3eca7cd75afe23550ebdd2be1decef3faa",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "module": "FormalConjectures.ErdosProblems.514",
+      "declaration": "Erdos514.erdos_514.parts.i",
+      "adapter": "Erdos514.erdos_514.parts.i_of_not_polynomial",
+      "license": "Apache-2.0",
+      "upstream": "https://github.com/google-deepmind/formal-conjectures/pull/8514"
+    }
+  ],
+  "composition": "unverified"
+}
