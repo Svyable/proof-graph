@@ -1,0 +1,17 @@
+[
+  {
+    "gap": "common-environment-composition",
+    "target": "erdos:514:i",
+    "status": "proposed"
+  },
+  {
+    "gap": "hayman-existence-formalization",
+    "target": "erdos:514:iii-power",
+    "status": "proposed"
+  },
+  {
+    "gap": "precise-path-length-statement",
+    "target": "erdos:514:ii",
+    "status": "proposed"
+  }
+]

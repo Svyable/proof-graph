@@ -1,18 +1,18 @@
-# Roadmap
+# Roadmap and implementation gates
 
-| Milestone | Deliverable | Exit gate |
+| Milestone | Current implementation | Remaining gate |
 |---|---|---|
-| PG-001 | Scaffold, records, CLI, docs | Unit tests and static site checks |
-| PG-002 | Source snapshot manifests | Exact revisions, licenses, immutable digests |
-| PG-003 | Lean declaration extraction | Fixtures preserve quantifiers and definitions |
-| PG-004 | Isolated replay and axiom audit | Reject sorryAx and custom axioms |
-| PG-005 | Problem 514 composition | Replay external proof and exact target or document blocker |
-| PG-006 | Catalogue crosswalk | Erdős, Formal Conjectures, JSP, Palomar mappings |
-| PG-007 | Fingerprints and SQLite index | Deterministic retrieval and rebuild |
-| PG-008 | Adapter synthesis | Directional Lean certificates |
-| PG-009 | Benchmark | 100 labeled pairs including near-matches, quantifier changes, hidden axioms and incompatibility |
-| PG-010 | Contribution generator | Attribution-complete, reproducible patches |
-| PG-011 | Gap intelligence | Dependency ranking with uncertainty and cost estimates |
-| PG-012 | Public API and MCP | Read-only evidence access and reproducible queries |
+| PG-001 | Registry, CI, docs | Pages activation |
+| PG-002 | Pinned Problem 514 snapshots and checkout metadata hashes | General source acquisition and license audit |
+| PG-003 | Native Lean declaration type diagnostic | Canonical expression serialization and structural tests |
+| PG-004 | Axiom fixture and restricted Docker command planner | Executed hardened worker and independent kernel replay |
+| PG-005 | Candidate adapter port, incompatible pins detected | Actual external replay and exact upstream composition |
+| PG-006 | Curated JSP/Erdős/Formal Conjectures/literature crosswalk | Live adapters, Palomar and Mathlib declaration coverage |
+| PG-007 | Lexical fingerprint and rebuildable SQLite | Elaborated structural fingerprints and larger index |
+| PG-008 | Explicit candidate adapter and typed relation records | General certified adapter synthesis |
+| PG-009 | Synthetic 100-query retrieval baseline | Labeled mathematical pairs and compute comparison |
+| PG-010 | Attribution-aware draft dossier generator | Reproducible upstream patch with verified proof |
+| PG-011 | Proposed dependency fan-out ranking | Verified graph edges, cost and uncertainty calibration |
+| PG-012 | Loopback HTTP and experimental stdio MCP subset | Protocol conformance, public deployment and scalability |
 
-Benchmark against direct proof generation, semantic retrieval, deterministic reconciliation and optional AI-assisted adapters. Measure total costs, failures, false positives and accepted certificates; do not invent benchmarks.
+No external mathematical relation is certified by this release. Gates must not be closed based on source similarity, proposed adapters, diagnostic strings, hashes, or separately replayed incompatible environments.

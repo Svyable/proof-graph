@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "mappings": [
+    {
+      "claim": "jsp:000412:i",
+      "ecosystem": "justin-sun-prize",
+      "external_id": "JSP-000412",
+      "url": "https://github.com/TheJustinSunPrize/awards/blob/main/problems/catalog-0401-0500.md#JSP-000412"
+    },
+    {
+      "claim": "jsp:000412:i",
+      "ecosystem": "external-lean",
+      "external_id": "Erdos514.erdos_514",
+      "url": "https://github.com/hongjin-he/erdos-lean/blob/b932841ff3d80f369a5a9308b6b3e88a78dd37ee/ErdosLean/Erdos514/Main.lean"
+    },
+    {
+      "claim": "erdos:514:i",
+      "ecosystem": "erdos",
+      "external_id": "514(i)",
+      "url": "https://www.erdosproblems.com/514"
+    },
+    {
+      "claim": "erdos:514:i",
+      "ecosystem": "formal-conjectures",
+      "external_id": "PR-8514",
+      "url": "https://github.com/google-deepmind/formal-conjectures/pull/8514"
+    },
+    {
+      "claim": "erdos:514:ii",
+      "ecosystem": "literature",
+      "external_id": "10.1112/jlms/s2-32.3.497",
+      "url": "https://doi.org/10.1112/jlms/s2-32.3.497"
+    },
+    {
+      "claim": "erdos:514:iii-power",
+      "ecosystem": "literature",
+      "external_id": "arXiv:1809.07200",
+      "url": "https://arxiv.org/abs/1809.07200"
+    }
+  ],
+  "unresolved": [
+    {
+      "ecosystem": "palomar",
+      "reason": "No registration confirmed for this proof."
+    },
+    {
+      "ecosystem": "mathlib",
+      "reason": "Individual declaration dependency extraction pending."
+    }
+  ]
+}
