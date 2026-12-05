@@ -2,11 +2,11 @@
 
 | Milestone | Current implementation | Remaining gate |
 |---|---|---|
-| PG-001 | Registry, CI, docs | Pages activation |
+| PG-001 | Registry, CI, docs | Native Pages deployment passed |
 | PG-002 | Pinned Problem 514 snapshots and checkout metadata hashes | Bounded pinned GitHub acquisition; remaining license audit |
-| PG-003 | Native Lean declaration type diagnostic | Canonical expression serialization and structural tests |
-| PG-004 | Axiom fixture and restricted Docker command planner | Executed hardened worker and independent kernel replay |
-| PG-005 | Candidate adapter port, incompatible pins detected | Actual external replay and exact upstream composition |
+| PG-003 | Native Lean structural encoding; alpha-renaming and quantifier tests passed | Universe normalization and environment-aware retrieval |
+| PG-004 | Axiom fixture and independent Comparator fixture passed; external namespace replay workflow | Hardened external worker and independent external kernel replay |
+| PG-005 | Pinned candidate adapter and isolated diagnostic replay workflow | Actual replay result and exact upstream composition |
 | PG-006 | Curated JSP/Erdős/Formal Conjectures/literature crosswalk | JSP parser and Palomar query client; remaining structured Erdős/Mathlib coverage and live integration testing |
 | PG-007 | Lexical fingerprint and rebuildable SQLite | Elaborated structural fingerprints and larger index |
 | PG-008 | Explicit candidate adapter and typed relation records | General certified adapter synthesis beyond finite Boolean formulas |
