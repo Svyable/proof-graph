@@ -1,0 +1,26 @@
+name: Problem 514 diagnostic replay
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/replay_514.sh', 'scripts/stage_514.py', 'lean/Case514Candidate.lean', '.github/workflows/replay-514.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install trusted runner tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Replay in isolated namespace
+        run: bash scripts/replay_514.sh
