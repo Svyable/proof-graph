@@ -19,6 +19,19 @@ python -m http.server 8000 --directory docs
 
 Python 3.11+; no runtime dependencies. The current scaffold validates evidence records and exposes research gaps. It does **not** replay Lean proofs or certify mathematical relations yet.
 
+## Research toolkit
+
+See [toolkit documentation](docs/toolkit.md) and [verification gates](docs/verification.md).
+
+```sh
+python -m proofgraph.discovery JSP-000412
+python -m proofgraph.snapshot records/snapshots/erdos-0514.json
+python -m proofgraph.benchmark
+python -m proofgraph.api --stdio
+```
+
+These are candidate discovery and evidence tools, not a certified proof service.
+
 ## Publishing
 
 In Settings → Pages, select GitHub Actions as the source and run the Pages workflow. Alternatively select Deploy from a branch → main → /docs (disable the custom deployment workflow if using branch publishing).

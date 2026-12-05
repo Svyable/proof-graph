@@ -14,3 +14,6 @@ jobs:
       - run: python -m proofgraph validate
       - run: python -m proofgraph inspect erdos:514
       - run: test -s docs/index.html && test -s docs/assets/style.css && test -s docs/assets/mark.svg
+      - run: python -m proofgraph.discovery JSP-000412
+      - run: python -m proofgraph.benchmark
+      - run: python -m proofgraph.snapshot records/snapshots/erdos-0514.json

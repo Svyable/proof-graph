@@ -20,3 +20,9 @@ jobs:
         run: elan toolchain install "$(cat lean-toolchain)"
       - name: Replay trusted fixture
         run: python scripts/check_fixture.py
+      - name: Extract elaborated declaration types
+        working-directory: lean
+        run: |
+          lean Extract.lean | tee /tmp/pg-extract.log
+          grep -F 'PG_DECL And.left' /tmp/pg-extract.log
+          grep -F 'PG_DECL And.right' /tmp/pg-extract.log
