@@ -41,3 +41,7 @@ The repository uses GitHub's native Pages branch deployment. Keep the source con
 ## Status
 
 Experimental. No verified proofs are asserted by the initial registry. Source links are references, not verification certificates.
+
+## License
+
+Original work in this repository is licensed under the [Apache License, Version 2.0](LICENSE). External proofs are referenced by link and hash, not included, and keep their own licenses.
