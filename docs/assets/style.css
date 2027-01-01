@@ -3,3 +3,8 @@
 footer .project-links{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:0 1rem;max-width:100%;min-width:0;margin:0;padding:0;font-size:inherit}
 footer .project-links a{display:inline-flex;align-items:center;min-height:44px;padding:.2rem 0;color:inherit;text-decoration:underline;text-underline-offset:.18em}
 footer .project-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Conceptual decorative trace; never substitutes for the actual research record. */
+.proof-link-trace{opacity:0;stroke-dasharray:16 100;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.proof-link-trace{animation:proof-link-trace 4.2s ease-in-out 1}@keyframes proof-link-trace{0%{opacity:0;stroke-dashoffset:16}20%{opacity:.85}80%{opacity:.75}100%{opacity:0;stroke-dashoffset:-100}}}
+@media(prefers-reduced-motion:reduce){.proof-link-trace{animation:none;opacity:0}}
